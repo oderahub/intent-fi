@@ -1,0 +1,48 @@
+{
+  "name": "intent-fi-x402",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "contracts:compile": "cd packages/contracts && npx hardhat compile && cd ../..",
+    "contracts:test": "cd packages/contracts && npx hardhat test && cd ../..",
+    "contracts:deploy": "cd packages/contracts && npx hardhat run scripts/deploy.ts --network mantleSepolia && cd ../..",
+    "db:push": "prisma db push",
+    "db:studio": "prisma studio"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.10.0",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.1",
+    "@prisma/client": "^6.19.0",
+    "@rainbow-me/rainbowkit": "^2.2.9",
+    "@tanstack/react-query": "^5.90.12",
+    "ethers": "^6.16.0",
+    "next": "15.5.7",
+    "prisma": "^6.19.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "viem": "^2.41.2",
+    "wagmi": "^2.19.5",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "autoprefixer": "^10.4.22",
+    "hardhat": "^2.27.1",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@intent-fi/contracts",
+  "version": "1.0.0",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.ts --network mantleSepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.1.0",
+    "eslint": "^9.39.1",
+    "eslint-config-next": "^16.0.7",
+    "hardhat": "^2.22.0"
+  }
+}
